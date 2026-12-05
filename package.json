@@ -22,7 +22,7 @@
 		"test": "bun test"
 	},
 	"dependencies": {
-		"@swc/core": "^1.16.2",
+		"@swc/core": "1.16.22",
 		"fflate": "^0.8.3",
 		"rolldown": "^1.2.7",
 		"typescript": "^7.0.2"
